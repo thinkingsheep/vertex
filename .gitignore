@@ -1,0 +1,8 @@
+vertex-key.json
+*.png
+*.jpg
+*.mp4
+*.wav
+*.sh
+__pycache__/
+*.pyc
